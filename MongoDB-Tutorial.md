@@ -40,3 +40,5 @@ Eg;
 
 **Note:** No schema restriction
 
+## Key Characteristics of MongoDB
+* All information related to a document will be stored in a single place. Therefore to retrieve data, it's not required to perform join operation. Hence retrival iss very fast.
