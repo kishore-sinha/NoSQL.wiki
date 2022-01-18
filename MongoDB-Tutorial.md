@@ -25,16 +25,16 @@ Eg;
 * Collections: Customers, Products, Orders, etc
 * Customer collection: contains several customer documents
 
-document-1:
-{
- "Name":"John",
- "Age":"40",
- "Salary":"10000"
-}
+> document-1:
+> {
+>  "Name":"John",
+>  "Age":"40",
+>  "Salary":"10000"
+> }
 
-document-2:
-{
- "Name":"Robert"
-}
+> document-2:
+> {
+>  "Name":"Robert"
+> }
 
-* No schema restriction
+**Note:** No schema restriction
