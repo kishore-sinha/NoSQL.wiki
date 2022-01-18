@@ -21,17 +21,20 @@ Each database contains several collections.
 Each collection contains several documents.
 
 Eg;
-Database: Shopping cart database
-Collections: Customers, Products, Orders, etc
-Customer collection: contains several customer documents
+* Database: Shopping cart database
+* Collections: Customers, Products, Orders, etc
+* Customer collection: contains several customer documents
+
 document-1:
 {
  "Name":"John",
  "Age":"40",
  "Salary":"10000"
 }
+
 document-2:
 {
  "Name":"Robert"
 }
+
 * No schema restriction
