@@ -41,4 +41,8 @@ Eg;
 **Note:** No schema restriction
 
 ## Key Characteristics of MongoDB
-* All information related to a document will be stored in a single place. Therefore to retrieve data, it's not required to perform join operation. Hence retrival iss very fast.
+* All information related to a document will be stored in a single place. Therefore to retrieve data, it's not required to perform join operation. Hence retrieval is very fast.
+* Documents are independent of each other and have no schema restriction. Therefore we can store unstructured data like video or audio file
+* We can perform operations like editing an existing document, deleting a document, and inserting a new document very easily.
+* Retrieval data will be in the form of JSON which can be understood by any programming language without any conversion.
+* We can store a very huge amount of data hence scalability is more.
