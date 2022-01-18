@@ -11,6 +11,27 @@
 
 **NoSql Database**
 * This database internally contains collections, just like the table in relational db.
-* Each collection internally contains documents, like records in relational db.
+* Each collection internally contains documents, like records/rows in relational db.
 * Data will be stored in separate documents and each document is independent of others.
 * Examples: MongoDB
+
+## MongoDB Structure
+MongoDB physical database contains several logical databases.
+Each database contains several collections.
+Each collection contains several documents.
+
+Eg;
+Database: Shopping cart database
+Collections: Customers, Products, Orders, etc
+Customer collection: contains several customer documents
+document-1:
+{
+ "Name":"John",
+ "Age":"40",
+ "Salary":"10000"
+}
+document-2:
+{
+ "Name":"Robert"
+}
+* No schema restriction
