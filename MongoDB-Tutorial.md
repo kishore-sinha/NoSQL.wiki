@@ -46,3 +46,5 @@ Eg;
 * We can perform operations like editing an existing document, deleting a document, and inserting a new document very easily.
 * Retrieval data will be in the form of JSON which can be understood by any programming language without any conversion.
 * We can store a very huge amount of data hence scalability is more.
+
+**Note:** Performance and Flexibility are the biggest assets of MongoDB.
