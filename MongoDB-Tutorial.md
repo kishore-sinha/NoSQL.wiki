@@ -24,6 +24,7 @@ Eg;
 * Database: Shopping cart database
 * Collections: Customers, Products, Orders, etc
 * Customer collection: contains several customer documents
+* Data stored in MongoDB as JSON format. [**J**ava **S**cript **O**bject **N**otation]
 
 > document-1:
 > {
@@ -38,3 +39,4 @@ Eg;
 > }
 
 **Note:** No schema restriction
+
